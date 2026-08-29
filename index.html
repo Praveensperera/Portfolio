@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo.jpg">
+    <title>Praveen | Portfolio</title>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav>
+            <img src="images/logo.jpg" id="logo" alt="Logo">
+            <div id="buttons">
+                <div class="dropdown">
+                    <a href="#about" class="navi-lnk">About Me</a>
+                    <div class="dropdown-content">
+                        <a href="#education">Education</a>
+                        <a href="#sports">Extracurricular</a>
+                    </div>
+                </div>
+                <div class="navi-btn"><a href="#project" class="navi-lnk">Projects</a></div>
+                <div class="navi-btn"><a href="#skills" class="navi-lnk">Skills</a></div>
+                <div class="navi-btn"><a href="#learning" class="navi-lnk">Learning</a></div>
+                <div class="navi-btn"><a href="#contact-div" class="navi-lnk">Contact</a></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" >
+        <div class="greeting" id="greeting"></div>
+        <p id="home1">Hi, I am</p>
+        <p class="word" id="word"></p>
+        <p id="home3">Frontend Developer & Computer Science Student</p>
+    </section>
+
+    <!-- Back to Top Floating Button -->
+    <div class="home">
+        <button id="home-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" aria-label="Scroll to top">
+            &#8593;
+        </button>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="main-container" id="about">
+
+        <div class="section-title">
+            <h2><i class="fa-solid fa-user-gear icon-accent"></i> About Me</h2>
+        </div>
+
+        <!-- Short Top Bio Description -->
+        <div class="about-top-bio">
+            <p >
+                I am a passionate <strong>Frontend Developer & Computer Science Student</strong> focused on building clean web interfaces, embedded systems, and real-time machine learning applications. Driven by curiosity and hardware-software integration, I turn complex technical challenges into efficient, user-centric solutions.
+            </p>
+        </div>
+
+        <!-- Educational Qualifications Section -->
+        <section class="section-box" id="education">
+            <div class="section-title">
+                <h2><i class="fa-solid fa-graduation-cap icon-accent"></i> Educational Qualifications</h2>
+            </div>
+            <div class="cards-list">
+                
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title">BSc (Hons) in Computer Science</div>
+                        <div class="card-date">Currently Reading</div>
+                    </div>
+                    <div class="card-sub">General Sir John Kotelawala Defence University</div>
+                    <div class="card-desc">
+                        Focusing on Web Development, Software Architecture, Database Systems, and Data Structures.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title">G.C.E. Advanced Level (A/L)</div>
+                        <div class="card-date">2024</div>
+                    </div>
+                    <div class="card-sub">St. Peter's College, Colombo 04</div>
+                    <div class="card-desc">
+                        Successfully passed with 1 B Pass and 2 C Passes.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title">G.C.E. Ordinary Level (O/L)</div>
+                        <div class="card-date">2021</div>
+                    </div>
+                    <div class="card-sub">St. Peter's College, Colombo 04</div>
+                    <div class="card-desc">
+                        Successfully passed with 9 A Passes.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Extracurricular & Achievements Section -->
+        <section class="section-box" id="sports">
+            <div class="section-title">
+                <h2><i class="fa-solid fa-trophy icon-accent"></i> Extracurricular Activities</h2>
+            </div>
+            <div class="cards-list">
+                
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <i class="fa-solid fa-hockey-puck item-icon"></i> Field Hockey
+                        </div>
+                        <div class="card-date">2016 – 2023</div>
+                    </div>
+                    <div class="card-sub">School 1st XI Team</div>
+                    <div class="card-desc">
+                        Recognized for outstanding performance in hockey, achieving Runner-Up, 2nd Runner-Up, and multiple honors in school level and National level tournaments.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <i class="fa-solid fa-guitar item-icon"></i> Oriental Orchestra
+                        </div>
+                        <div class="card-date">2019 – 2023</div>
+                    </div>
+                    <div class="card-sub">School Oriental Orchestra</div>
+                    <div class="card-desc">
+                        Served as an active member performing with proficiency in both violin and acoustic guitar.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title">
+                            <i class="fa-solid fa-microphone-lines item-icon"></i> Oriental Choir
+                        </div>
+                        <div class="card-date">2019 – 2023</div>
+                    </div>
+                    <div class="card-sub">School Oriental Choir</div>
+                    <div class="card-desc">
+                        Participated actively as a key vocalist in school and regional choral events.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="project" class="section-box">
+            <div class="section-title">
+                <h2><i class="fa-solid fa-diagram-project icon-accent"></i> Featured Projects</h2>
+            </div>
+            <div class="cards-list">
+                
+                <div class="card content-card project-card">
+                    <div class="card-header">
+                        <div class="card-title">Hardware Project: Sign Language Decoder</div>
+                        <div class="card-date">In Progress</div>
+                    </div>
+                    <div class="card-sub">Embedded Systems & Gesture Recognition</div>
+                    <div class="card-desc">
+                        Developing a smart gesture-decoding glove engineered to translate American Sign Language (ASL) alphabet movements into readable digital text.
+                    </div>
+
+                    <!-- Toggle Button -->
+                    <button class="toggle-btn" onclick="toggleProjectDetails(this)">
+                        Know More About This Project <span class="arrow">&#9660;</span>
+                    </button>
+
+                    <!-- Hidden Expanded Content -->
+                    <div class="project-details">
+                        
+                        <!-- Overview -->
+                        <div class="details-section">
+                            <h4 class="details-heading">Project Overview</h4>
+                            <p class="details-text">
+                                This wearable human-computer interface translates physical Sign Language gestures into text and spoken audio in real time. Designed to bridge communication gaps for the speech and hearing-impaired, the glove captures real-time hand movements and finger flexions, processing sensor metrics through an on-board machine learning model to broadcast translated tokens directly to a companion mobile application.
+                            </p>
+                        </div>
+
+                        <!-- Tech Stack Tags -->
+                        <div class="details-section">
+                            <h4 class="details-heading">Technologies Used</h4>
+                            <div class="tech-tags">
+                                <span class="tech-tag">ESP32-C3</span>
+                                <span class="tech-tag">MPU6050 IMU</span>
+                                <span class="tech-tag">C++ / Arduino</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Scikit-Learn</span>
+                                <span class="tech-tag">NumPy</span>
+                                <span class="tech-tag">I2C Protocol</span>
+                                <span class="tech-tag">Bluetooth / BLE</span>
+                            </div>
+                        </div>
+
+                        <!-- System Architecture Grid -->
+                        <div class="details-section">
+                            <h4 class="details-heading">Key System Architecture</h4>
+                            <div class="arch-grid">
+                                
+                                <div class="arch-card">
+                                    <div class="arch-title">Hardware & Sensor Acquisition</div>
+                                    <p class="arch-desc">
+                                        Driven by an ESP32-C3 microcontroller, the glove integrates a 5-channel flex sensor array (configured with adjustable 50k &Omega; voltage dividers for precision finger calibration) alongside an MPU6050 6-axis IMU for motion tracking. An external YP-06 buck regulator provides isolated power domain management to protect analog accuracy.
+                                    </p>
+                                </div>
+
+                                <div class="arch-card">
+                                    <div class="arch-title">Firmware & Signal Conditioning</div>
+                                    <p class="arch-desc">
+                                        To combat electrical noise and thermal drift, on-chip firmware executes a double-reading ADC strategy coupled with a 10-sample digital moving average filter, normalizing raw signals into a stable percentage scale.
+                                    </p>
+                                </div>
+
+                                <div class="arch-card">
+                                    <div class="arch-title">Machine Learning Pipeline</div>
+                                    <p class="arch-desc">
+                                        Sensor feature vectors are processed through a Scikit-Learn classification framework (utilizing algorithms like K-Nearest Neighbors and Random Forests) trained on custom dataset streams.
+                                    </p>
+                                </div>
+
+                                <div class="arch-card">
+                                    <div class="arch-title">Mobile & Audio Output</div>
+                                    <p class="arch-desc">
+                                        Classified gestures are transmitted via low-power Bluetooth to a mobile interface that renders instantaneous text updates and voice synthesis outputs.
+                                    </p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Vertical Gallery -->
+                        <div class="details-section">
+                            <h4 class="details-heading">Project Gallery</h4>
+                            <div class="vertical-gallery">
+                                <img src="images/sensors.jpeg" alt="Hardware Setup" class="gallery-img">
+                                <img src="images/potentiometer.jpeg" alt="Sensor Calibration" class="gallery-img">
+                                <img src="images/glove.jpeg" alt="Mobile App Interface" class="gallery-img">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Stack Section (Itemized Breakdown) -->
+        <section id="skills" class="section-box">
+            <div class="section-title">
+                <h2><i class="fa-solid fa-code icon-accent"></i> Technical Stack</h2>
+            </div>
+            <div class="cards-list">
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-brands fa-html5 item-icon"></i> HTML5 & CSS3</div>
+                        <div class="card-date">Advanced</div>
+                    </div>
+                    <div class="card-sub">Frontend Fundamentals</div>
+                    <div class="card-desc">
+                        Responsive design, Flexbox, Grid, CSS animations, glassmorphism UI, and semantic web markup.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-brands fa-js item-icon"></i> JavaScript (ES6+)</div>
+                        <div class="card-date">Proficient</div>
+                    </div>
+                    <div class="card-sub">Core Web Scripting</div>
+                    <div class="card-desc">
+                        DOM manipulation, asynchronous operations (Promises/Async-Await), event handling, and ES6 module structure.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-solid fa-code item-icon"></i> C++</div>
+                        <div class="card-date">Proficient</div>
+                    </div>
+                    <div class="card-sub">Embedded Systems & OOP</div>
+                    <div class="card-desc">
+                        Object-oriented programming, data structures, ESP32 microcontrollers, I2C protocols, and hardware firmware logic.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-brands fa-python item-icon"></i> Python</div>
+                        <div class="card-date">Intermediate</div>
+                    </div>
+                    <div class="card-sub">Data Science & ML</div>
+                    <div class="card-desc">
+                        Data manipulation with NumPy, classification modeling using Scikit-Learn, and automation scripting.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-solid fa-database item-icon"></i> PHP & MySQL</div>
+                        <div class="card-date">Intermediate</div>
+                    </div>
+                    <div class="card-sub">Backend & Databases</div>
+                    <div class="card-desc">
+                        Relational database schema design, SQL queries, and basic backend integration for web forms.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Coursera & Professional Learning Section -->
+        <section id="learning" class="section-box">
+            <div class="section-title">
+                <h2><i class="fa-solid fa-laptop-code icon-accent"></i> In Progress & Certifications</h2>
+            </div>
+            <div class="cards-list">
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-brands fa-google item-icon"></i> Google AI Professional Certificate</div>
+                        <div class="card-date">In Progress</div>
+                    </div>
+                    <div class="card-sub">Coursera • Google</div>
+                    <div class="card-desc">
+                        Exploring artificial intelligence foundational concepts, prompt engineering, generative AI models, and real-world application building.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-solid fa-brain item-icon"></i> Machine Learning Specialization</div>
+                        <div class="card-date">In Progress</div>
+                    </div>
+                    <div class="card-sub">Coursera • DeepLearning.AI</div>
+                    <div class="card-desc">
+                        Studying supervised learning (linear/logistic regression, neural networks) and unsupervised methods for intelligent applications.
+                    </div>
+                </div>
+
+                <div class="card content-card">
+                    <div class="card-header">
+                        <div class="card-title"><i class="fa-brands fa-react item-icon"></i> Meta Front-End Developer Specialization</div>
+                        <div class="card-date">In Progress</div>
+                    </div>
+                    <div class="card-sub">Coursera • Meta</div>
+                    <div class="card-desc">
+                        Building expertise in modern UI architectures, component-driven web interfaces, React basics, and version control workflows.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Contact & Footer -->
+    <footer id="contact-div">
+        <div class="con-heading">
+            <div class="status-badge">
+                <div class="status-loader">
+                    <span class="status-core"></span>
+                </div>
+                <span class="status-text">Status: Open for Software & Hardware Opportunities</span>
+            </div>
+
+            <h2 class="section-title-main">Signal Open — Let's Build Together</h2>
+            <p class="section-subtitle">Have a project in mind, a system to debug, or an open technical role? Drop a line below.</p>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="contact">
+                <img src="images/f.png" class="con-img" alt="Facebook"> 
+                <button class="btn btn-social btn-facebook" onclick="window.location.href='https://www.facebook.com/praveen.perera.5030';">Facebook</button>    
+            </div>
+
+            <div class="contact">
+                <img src="images/i.png" class="con-img" alt="Instagram"> 
+                <button class="btn btn-social btn-instagram" onclick="window.location.href='https://www.instagram.com/praveen_sperera/?next=%2F';">Instagram</button>    
+            </div>
+
+            <div class="contact">
+                <img src="images/l.png" class="con-img" alt="LinkedIn"> 
+                <button class="btn btn-social btn-linkedin" onclick="window.location.href='https://www.linkedin.com/in/praveen-perera-46781a3aa/';">LinkedIn</button>    
+            </div>
+
+            <div class="contact">
+                <img src="images/w.png" class="con-img" alt="WhatsApp"> 
+                <button class="btn btn-social btn-whatsapp" onclick="window.location.href='https://wa.me/0758809303';">WhatsApp</button>    
+            </div>
+
+            <div class="contact">
+                <img src="images/github.jpg" class="con-img" alt="GitHub"> 
+                <button class="btn btn-social btn-github" onclick="window.location.href='https://github.com/Praveensperera';">GitHub</button>    
+            </div>
+
+            <div class="contact">
+                <img src="images/y.png" class="con-img" alt="YouTube"> 
+                <button class="btn btn-social btn-youtube" onclick="window.location.href='https://youtube.com/@praveenperera5942';">YouTube</button>    
+            </div>
+
+            <!-- Direct Contact Form -->
+            <div id="outer">
+                <div id="form">
+                    <h3 id="heading">Transmit Direct Message</h3> 
+                    <form id="Uform" onsubmit="sendEmail(event)">
+                        <div class="field-container">
+                            <label class="nametag">Email Address</label>
+                            <input class="userin" id="userEmail" type="email" name="email" placeholder="name@domain.com" required>
+                        </div>
+                        <div class="field-container">
+                            <label class="nametag">Message</label>
+                            <textarea class="userin" id="userMessage" name="message" rows="4" placeholder="Have a project in mind or an open role? Drop a line..." required></textarea>
+                        </div>
+                        <button id="btn" type="submit">[ Transmit Signal ]</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© Praveen Perera. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
